@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.8/jquery.inputmask.min.js"></script>
+<script>
+  $(document).ready(function(){
+    $('#user-phone').inputmask("+7 (999) 999-99-99");
+  });
+</script>
+    <script src="./script.js" defer></script>
+    <script src="//timer.sinoby.ru/public/assets/embed/timer-core.min.js?v=20260519a"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__top-block container">
+        <div class="header__logo-block">
+          <a href="/" class="header-logo">
+            <img
+              class="header__logo-image"
+              src="./image/haval-logo.png"
+              alt="Haval Logo"
+              width="160"
+              height="40"
+              loading="lazy"
+            />
+          </a>
+        </div>
+        <div class="header__phone-block">
+          <a href="tel:+00000000000" class="phone-link">+0 000 000 00 00</a>
+        </div>
+        <div class="header__location-block">
+          <address class="header__address-info">
+            <p>
+              г. Москва<br />Часы работы с
+              <time datetime="09:00">09:00</time> до
+              <time datetime="21:00">21:00</time>
+            </p>
+          </address>
+        </div>
+      </div>
+      <nav class="header__bottom-block container">
+        <ul class="header__model-list">
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> M6 </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> DARGO X </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> DARGO </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> JOLION </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> F7x </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> F7 </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> H9 </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> GWM Poer </a>
+          </li>
+          <li class="header__model-item">
+            <a href="/" class="header__model-link"> GWM Poer KINGKONG </a>
+          </li>
+        </ul>
+        <ul class="header__menu-action">
+          <li class="header__menu-item">
+            <a href="" class="header__menu-link"> ПОДОБРАТЬ КОМПЛЕКТАЦИЮ </a>
+          </li>
+          <li class="header__menu-item">
+            <a href="" class="header__menu-link"> ТЕСТ-ДРАЙВ </a>
+          </li>
+          <li class="header__menu-item">
+            <a href="" class="header__menu-link"> КОНТАКТЫ </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero__section">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Увеличиваем выгоды на HAVAL</h1>
+          <div class="hero__title-accent">в Химках к Чёрной пятнице!</div>
+        </div>
+        <a href="/" class="hero__button button-accent button" data-fancybox data-src="#modal-callback">
+          Зафиксировать условия
+        </a>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <div class="promo-banner__container container">
+        <h2 class="promo-banner__title">
+          Оставьте заявку и зафиксируйте условия
+        </h2>
+        <div class="promo-banner__timer">
+          <div
+            class="sinoby-timer"
+            data-sinoby-reserve="sinoby-7dzrtj"
+            data-config='{
+             "type": "fixed-end",
+             "preset": "rings-soft",
+             "schedule": {
+               "endAt": "2026-06-01T00:00:00"
+             },
+             "visibility": {
+               "separator": false
+             },
+             "style": {
+               "digitsFont": "Roboto, sans-serif",
+               "digitGap": 8,
+               "digitColor": "#000000",
+               "labelSize": 14,
+               "labelGap": 0,
+               "labelColor": "#b9b9b9",
+               "cardBackgroundColor": "#f8fafc",
+               "ringCurrentColor": "#00cabf",
+               "ringRemainingColor": "#d6d6d6"
+             }
+           }'
+            data-lazy="true"
+          ></div>
+        </div>
+        <a href="#order-form" class="promo-banner__button button-accent button" data-fancybox data-src="#modal-callback">
+          Зафиксировать условия
+        </a>
+      </div>
+    </section>
+
+    <section class="catalog container">
+      <div class="catalog__wrapper">
+        <article class="card">
+          <div class="card__badge">
+            В НАЛИЧИИ 
+            <div class="card__badge-accent">
+              21 АВТОМОБИЛЬ
+            </div>
+        </div>
+          <div class="card__inner">
+            <div class="card__header">
+              <h2 class="card__title">HAVAL M6</h2>
+              <a href="#" class="card__test-drive">Записаться на тест-драйв</a>
+            </div>
+
+            <div class="card__discount">
+              Выгода до <span class="card__discount-accent">410 000 ₽</span>
+            </div>
+
+            <div class="card__image-wrapper">
+              <img
+                src="./image/haval-m6-dark-gray.png"
+                alt="Haval M6"
+                class="card__image js-card-img"
+              />
+            </div>
+          </div>
+          <div class="card__colors">
+            <button 
+            class="color-dot color-black" 
+            data-car-img="./image/js-cars-image/haval-m6-black.png" 
+            aria-label="Черный">
+          </button>
+            <button 
+            class="color-dot color-white" 
+            data-car-img="./image/js-cars-image/haval-m6-white.png" 
+            aria-label="Белый">
+          </button>
+            <button
+              class="color-dot color-gray active"
+              data-car-img="./image/js-cars-image/haval-m6-grey.png"
+              aria-label="Серый"
+            ></button>
+          </div>
+          <ul class="card__features">
+            <li class="feature-item feature-item--gos">
+              Выгода по госпрограмме
+            </li>
+            <li class="feature-item feature-item--tradein">
+              Максимальные выгоды по<br>трейд-ин
+            </li>
+            <li class="feature-item feature-item--kasko">КАСКО в подарок</li>
+            <li class="feature-item feature-item--tires">
+              Зимние шины в подарок
+            </li>
+            <li class="feature-item feature-item--gift">
+              Доп.оборудование на 100 000₽ в подарок
+            </li>
+          </ul>
+          <div class="card__actions">
+            <button class="card__btn button-accent button" data-fancybox data-src="#modal-callback">
+              УЗНАТЬ СТОИМОСТЬ
+            </button>
+            <button class="card__btn card__btn--black button" data-fancybox data-src="#modal-callback">
+              РАССЧИТАТЬ КРЕДИТ
+            </button>
+            <button class="card__btn card__btn--outline button" data-fancybox data-src="#modal-callback">
+              ПОДОБРАТЬ КОМПЛЕКТАЦИЮ
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__badge">В НАЛИЧИИ</div>
+          <div class="card__inner">
+            <div class="card__header">
+              <h2 class="card__title">HAVAL DARGO X</h2>
+              <a href="#" class="card__test-drive">Записаться на тест-драйв</a>
+            </div>
+            <div class="card__discount">
+              Выгода до <span class="card__discount-accent">320 000 ₽</span>
+            </div>
+            <div class="card__image-wrapper">
+              <img
+                src="./image/haval-dargo-x-orange.png"
+                alt="Haval Dargo X"
+                class="card__image js-card-img"
+              />
+            </div>
+          </div>
+          <div class="card__colors">
+            <button 
+            class="color-dot color-gray" 
+            aria-label="Серый"
+            data-car-img="./image/js-cars-image/haval-dargo-x-gray.png">
+          </button>
+            <button 
+            class="color-dot color-black" 
+            aria-label="Черный"
+            data-car-img="./image/js-cars-image/haval-dargo-x-black.png">
+          </button>
+            <button 
+            class="color-dot color-white" 
+            aria-label="Белый"
+            data-car-img="./image/js-cars-image/haval-dargo-x-white.png">
+          </button>
+            <button
+              class="color-dot color-orange active"
+              aria-label="Оранжевый"
+              data-car-img="./image/js-cars-image/haval-dargo-x-orange.png">
+            </button>
+          </div>
+          <ul class="card__features">
+            <li class="feature-item feature-item--gos">
+              Выгода по госпрограмме
+            </li>
+            <li class="feature-item feature-item--tradein">
+              Максимальные выгоды по<br>трейд-ин
+            </li>
+            <li class="feature-item feature-item--kasko">КАСКО в подарок</li>
+            <li class="feature-item feature-item--tires">
+              Зимние шины в подарок
+            </li>
+            <li class="feature-item feature-item--gift">
+              Доп.оборудование на 100 000₽ в подарок
+            </li>
+          </ul>
+          <div class="card__actions">
+            <button class="card__btn button-accent button" data-fancybox data-src="#modal-callback">
+              УЗНАТЬ СТОИМОСТЬ
+            </button>
+            <button class="card__btn card__btn--black button" data-fancybox data-src="#modal-callback">
+              РАССЧИТАТЬ КРЕДИТ
+            </button>
+            <button class="card__btn card__btn--outline button" data-fancybox data-src="#modal-callback">
+              ПОДОБРАТЬ КОМПЛЕКТАЦИЮ
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <div id="modal-callback" class="modal" style="display: none;">
+  <div class="modal__header">
+    <h2 class="modal__title">Узнать стоимость</h2>
+    <p class="modal__subtitle">Оставьте заявку, и наш менеджер свяжется с вами в течение 10 минут, чтобы предложить индивидуальные условия.</p>
+  </div>
+  
+  <form class="modal__form" action="#" method="POST">
+    <div class="modal__field">
+      <label class="modal__label" for="user-phone">Номер телефона *</label>
+      <input 
+        id="user-phone"
+        type="tel" 
+        name="phone" 
+        class="modal__input" 
+        placeholder="+7 (___) ___-__-__" 
+        required
+      >
+    </div>
+    
+    <button type="submit" class="modal__btn button button-accent">
+      ОТПРАВИТЬ ЗАЯВКУ
+    </button>
+    
+    <p class="modal__policy">
+      Нажимая на кнопку, вы соглашаетесь на обработку персональных данных и с <a href="#" class="modal__policy-link">политикой конфиденциальности</a>.
+    </p>
+  </form>
+</div>
+  </body>
+</html>
